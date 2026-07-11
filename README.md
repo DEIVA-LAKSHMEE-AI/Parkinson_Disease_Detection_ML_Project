@@ -105,6 +105,20 @@ Parkinson_AI_Model/
 * Add real-time voice analysis
 * Integrate with a web/mobile application
 
+🔗 Live Demo: https://parkinson-disese.onrender.com
+
+##How it works
+Say "AAAAAA..." into your microphone for 3 seconds
+The app extracts audio features (MFCC, chroma, spectral contrast, etc.)
+A trained ML model predicts Healthy / Parkinson's with a confidence score
+
+
+##Tech stack
+Flask (backend)
+scikit-learn (ML model)
+librosa (audio feature extraction)
+Deployed on Render
+
 ## Author
 
 Deiva Lakshmee
